@@ -75,5 +75,12 @@ window.LISTES = [
     description: "Du prime inratable à l'émission guez : classe les programmes qui ont marqué la télé française.",
     statut: "Nouveau",
     actif: true
+  },
+  {
+    dossier: "bangers-oublies",
+    titre: "Bangers oubliés",
+    description: "Les tubes qu'on écoutait sur l'iPod Nano : lequel est l'ultime banger, lequel est rincé ?",
+    statut: "Nouveau",
+    actif: true
   }
 ];
