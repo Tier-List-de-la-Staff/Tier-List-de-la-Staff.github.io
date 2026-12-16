@@ -257,5 +257,13 @@ sendBtn.addEventListener("click", async ()=>{
   }
 });
 
+// ---------- accès pour les modules optionnels (zoom.js)
+window.TierListAPI = {
+  tiers: TIERS, names: NAMES, images: IMGS,
+  tierOf: id=>{ const c = byId(id); return c ? c.tier : null; },
+  order: ()=>S.order.slice(),
+  move: (id,tier)=>move(id,tier)
+};
+
 render();
 })();

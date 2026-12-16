@@ -82,5 +82,12 @@ window.LISTES = [
     description: "Les tubes qu'on écoutait sur l'iPod Nano : lequel est l'ultime banger, lequel est rincé ?",
     statut: "Nouveau",
     actif: true
+  },
+  {
+    dossier: "wustiverse",
+    titre: "Le Wustiverse",
+    description: "Quinze versions de Philippe Wüst, du GOAT du conseil à celui qu'on fuit le vendredi à 18 h.",
+    statut: "Nouveau",
+    actif: true
   }
 ];

@@ -111,3 +111,15 @@ service cloud.firestore {
 - N'importe qui peut taper le prénom d'un autre : c'est fait pour un jeu entre amis.
 - Le verdict relit tous les votes de sa liste à chaque visite. L'offre gratuite de Firestore
   (50 000 lectures par jour) tient jusqu'à quelques centaines de votes par liste avec beaucoup de visites.
+
+## Option : grandes images et zoom (assets/zoom.js)
+
+Pour une liste où les images doivent être bien visibles (ex. `wustiverse/`) :
+1. Dans `index.html` et `verdict.html` du dossier, ajouter après le dernier `<script>` :
+   `<script src="../assets/zoom.js"></script>`
+2. Dans `config.js`, ajouter `grandesImages: true` et, si on veut une image plus nette pour le zoom,
+   un champ `grande: "img/grand/xxx.jpg"` sur chaque élément.
+
+Un clic sur une image l'affiche en grand avec les boutons de tiers (touches 1 à 9, flèches, Échap).
+Les autres listes ne chargent pas ce fichier et ne changent pas.
+
